@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Временные файлы MS Office (открытые документы)
+~$*
+*.tmp
+
+# Редакторы и IDE
+.idea/
+.vscode/
+*.swp
